@@ -23,18 +23,6 @@
 
 ---
 
-<h3 align="center">Connect with me</h3>
-<p align="center">
-  <a href="mailto:asifforizy@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/asif-forizy" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</p>
-
----
-
 <h3 align="center">Languages & Tools</h3>
 <p align="center"> <img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,nodejs,express,nestjs,prisma,mongodb,mysql,postgres,docker,aws,vercel,netlify,js,ts,c,python,java,php,git,github,vscode,figma,postman,firebase,supabase&perline=10" /> </p>
 <p align="center">
@@ -58,13 +46,4 @@
 
 ---
 
-
-<h2 align="center">Contribution Graph</h2>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=asifforizy&theme=tokyo-night&hide_border=true" />
-</p>
-
-
----
 
