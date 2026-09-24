@@ -1,17 +1,22 @@
+<p align="center">
+  <img 
+    src="https://i.ibb.co/BKrsx83f/banner-v1.png"
+    alt="ASIF FORIZY Banner"
+    width="100%"
+  />
+</p>
 
+<h1 align="center">Hi, I'm Saifur R. Asif</h1>
+<h3 align="center">Full Stack | Next.js | Express.js | Prisma ORM| AI ML Engineer </h3>
 
-<h1 >Hi , I'm Saifur R. Asif</h1>
-<h3 >Full Stack | Next.js | Express.js | Prisma ORM| AI ML Engineer </h3>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=asifforizy&label=Profile%20views&color=0e75b6&style=flat" alt="asifforizy" />
+</p>
 
-Hi, I’m Saifur R. Asif, a Software Engineering student and a full-stack developer.
-I’m passionate about building web applications and solving real-world problems through software. My main focus is on backend and full-stack development, where I work with technologies like JavaScript, TypeScript, Node.js, Express.js, Next.js, PostgreSQL, Prisma, and REST APIs.
+---
 
-Alongside web development, I’m also interested in machine learning and research. I’ve been working with machine learning models, ensemble methods, and healthcare-related datasets, which has helped me develop an interest in applying technology to practical problems.
-
-I’m continuously learning, improving my problem-solving skills, and working with technologies that help me become a better software developer.
-My goal is to become a strong full-stack engineer who can build reliable, scalable, and user-focused software solutions.
-
-Thank you.
+- Currently i am learning ML DL NLP CNN RNN LLM RAG 
+- I'm in my final year of university and open to work
 - Reach me at **asifforizy@gmail.com**
 - Portfolio: <a href="https://asifforizy.netlify.app/" >Asif Forizy</a>
 
