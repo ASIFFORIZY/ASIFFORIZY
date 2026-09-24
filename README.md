@@ -1,23 +1,17 @@
-<p align="center">
-  <img 
-    src="https://i.ibb.co/spKTFwg8/Black-and-White-Minimalist-Personal-Profile-Linked-In-Banner.png"
-    alt="ASIF FORIZY Banner"
-    width="100%"
-  />
-</p>
 
-<h1 align="center">Hi , I'm ASIF FORIZY</h1>
-<h3 align="center">Full Stack Web Developer | MERN | Passionate About AI ML | Researcher</h3>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=asifforizy&label=Profile%20views&color=0e75b6&style=flat" alt="asifforizy" />
-</p>
+<h1 >Hi , I'm Saifur R. Asif</h1>
+<h3 >Full Stack | Next.js | Express.js | Prisma ORM| AI ML Engineer </h3>
 
----
+Hi, I’m Saifur R. Asif, a Software Engineering student and a full-stack developer.
+I’m passionate about building web applications and solving real-world problems through software. My main focus is on backend and full-stack development, where I work with technologies like JavaScript, TypeScript, Node.js, Express.js, Next.js, PostgreSQL, Prisma, and REST APIs.
 
-- I’m currently working on **E-commerce Website**
-- I’m currently learning **Express, TypeScript**
-- Ask me about **MERN**
+Alongside web development, I’m also interested in machine learning and research. I’ve been working with machine learning models, ensemble methods, and healthcare-related datasets, which has helped me develop an interest in applying technology to practical problems.
+
+I’m continuously learning, improving my problem-solving skills, and working with technologies that help me become a better software developer.
+My goal is to become a strong full-stack engineer who can build reliable, scalable, and user-focused software solutions.
+
+Thank you.
 - Reach me at **asifforizy@gmail.com**
 - Portfolio: <a href="https://asifforizy.netlify.app/" >Asif Forizy</a>
 
@@ -42,8 +36,5 @@
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=asifforizy&theme=github_dark" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=asifforizy&theme=github_dark" />
 </p>
-
-
----
 
 
